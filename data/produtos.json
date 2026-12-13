@@ -224,7 +224,7 @@
     "nome": "Bolotone",
     "descricao": "",
     "detalhes": "",
-    "preco": 32,
+    "preco": 34,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolotone.webp",
     "disponivel": true,
@@ -409,7 +409,7 @@
     "nome": "Bolo de Nozes com Damasco",
     "descricao": "",
     "detalhes": "",
-    "preco": 40,
+    "preco": 42,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-nozes-com-damasco.webp",
     "disponivel": true,
@@ -508,7 +508,7 @@
     "nome": "Vulcão de Napolitano com Nutella",
     "descricao": "",
     "detalhes": "",
-    "preco": 72,
+    "preco": 75,
     "categoria": "bolos-especiais",
     "foto": "",
     "disponivel": true,
@@ -519,7 +519,7 @@
     "nome": "Bolo de Cobertura e Vulcão de Nutella",
     "descricao": "",
     "detalhes": "",
-    "preco": 85,
+    "preco": 75,
     "categoria": "bolos-especiais",
     "foto": "",
     "disponivel": true,
@@ -596,7 +596,7 @@
     "nome": "Bolo de Maracujá com Cobertura",
     "descricao": "",
     "detalhes": "",
-    "preco": 43,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
     "disponivel": true,
@@ -662,7 +662,7 @@
     "nome": "Bolo de Banana com Cobertura",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
     "disponivel": true,
@@ -673,7 +673,7 @@
     "nome": "Bolo com Cobertura de Ovomaltine",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-com-cobertura-de-ovomaltine.webp",
     "disponivel": true,
@@ -684,7 +684,7 @@
     "nome": "Bolo com Cobertura de Brigadeiro",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
     "disponivel": true,
@@ -695,7 +695,7 @@
     "nome": "Bolo com Cobertura de Café",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-com-cobertura-de-cafe.webp",
     "disponivel": true,
@@ -706,7 +706,7 @@
     "nome": "Bolo com Cobertura Bicho de Pé",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
     "disponivel": true,
@@ -717,7 +717,7 @@
     "nome": "Bolo Napolitano com Cobertura",
     "descricao": "",
     "detalhes": "",
-    "preco": 65,
+    "preco": 57,
     "categoria": "bolos-com-cobertura",
     "foto": "",
     "disponivel": true,
@@ -728,7 +728,7 @@
     "nome": "Vulcão de Cenoura",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-de-cenoura.webp",
     "disponivel": true,
@@ -739,7 +739,7 @@
     "nome": "Vulcão de Chocolate",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-de-chocolate.webp",
     "disponivel": true,
@@ -750,7 +750,7 @@
     "nome": "Vulcão de Frutas Vermelhas",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "",
     "disponivel": true,
@@ -761,7 +761,7 @@
     "nome": "Vulcão de Limão",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "",
     "disponivel": true,
@@ -772,7 +772,7 @@
     "nome": "Vulcão de Maracujá",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 64,
     "categoria": "bolos-vulcao",
     "foto": "",
     "disponivel": true,
@@ -783,7 +783,7 @@
     "nome": "Vulcão de Ninho",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-de-ninho.webp",
     "disponivel": true,
@@ -794,7 +794,7 @@
     "nome": "Vulcão de Paçoca",
     "descricao": "",
     "detalhes": "",
-    "preco": 57,
+    "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "",
     "disponivel": true,
@@ -860,7 +860,7 @@
     "nome": "Vulcão Especial de Maracujá com Nutella",
     "descricao": "",
     "detalhes": "",
-    "preco": 65,
+    "preco": 71,
     "categoria": "bolos-vulcao",
     "foto": "",
     "disponivel": true,
@@ -904,7 +904,7 @@
     "nome": "Vulcão Especial de Prestígio",
     "descricao": "",
     "detalhes": "",
-    "preco": 65,
+    "preco": 71,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-especial-de-prestigio.webp",
     "disponivel": true,
@@ -948,7 +948,7 @@
     "nome": "Bolo Recheado de Abacaxi com Coco",
     "descricao": "Disponível nos tamanhos pequeno e grande.",
     "detalhes": "",
-    "preco": 55,
+    "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "",
     "disponivel": true,
@@ -956,11 +956,11 @@
     "tamanhos": [
       {
         "nome": "Pequeno",
-        "preco": 55
+        "preco": 110
       },
       {
         "nome": "Grande",
-        "preco": 110
+        "preco": 220
       }
     ]
   },
@@ -969,7 +969,7 @@
     "nome": "Bolo Recheado de Brigadeiro",
     "descricao": "Disponível nos tamanhos pequeno e grande.",
     "detalhes": "",
-    "preco": 55,
+    "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "",
     "disponivel": true,
@@ -977,11 +977,11 @@
     "tamanhos": [
       {
         "nome": "Pequeno",
-        "preco": 55
+        "preco": 110
       },
       {
         "nome": "Grande",
-        "preco": 110
+        "preco": 220
       }
     ]
   },
@@ -990,7 +990,7 @@
     "nome": "Bolo Recheado de Prestígio",
     "descricao": "Disponível nos tamanhos pequeno e grande.",
     "detalhes": "",
-    "preco": 55,
+    "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "img/produtos/bolo-recheado-de-prestigio.webp",
     "disponivel": true,
@@ -998,11 +998,11 @@
     "tamanhos": [
       {
         "nome": "Pequeno",
-        "preco": 55
+        "preco": 110
       },
       {
         "nome": "Grande",
-        "preco": 110
+        "preco": 220
       }
     ]
   },
@@ -1044,7 +1044,7 @@
     "nome": "Meio a Meio: Maracujá com Brigadeiro",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 64,
     "categoria": "bolos-meio-a-meio",
     "foto": "",
     "disponivel": true,
@@ -1055,7 +1055,7 @@
     "nome": "Piscininha Simples",
     "descricao": "",
     "detalhes": "",
-    "preco": 36,
+    "preco": 39,
     "categoria": "bolos-piscininha",
     "foto": "img/produtos/piscininha-simples.webp",
     "disponivel": true,
@@ -1066,7 +1066,7 @@
     "nome": "Piscininha Especial",
     "descricao": "",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "bolos-piscininha",
     "foto": "img/produtos/piscininha-especial.webp",
     "disponivel": true,
@@ -1264,7 +1264,7 @@
     "nome": "Bolo de Pote Tradicional",
     "descricao": "",
     "detalhes": "",
-    "preco": 16,
+    "preco": 14,
     "categoria": "bolos-de-pote",
     "foto": "",
     "disponivel": true,
@@ -1275,7 +1275,7 @@
     "nome": "Bolo de Pote Especial",
     "descricao": "",
     "detalhes": "",
-    "preco": 18,
+    "preco": 16,
     "categoria": "bolos-de-pote",
     "foto": "",
     "disponivel": true,
@@ -1298,7 +1298,7 @@
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 78
       }
     ]
   },
@@ -1319,7 +1319,7 @@
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 78
       }
     ]
   },
@@ -1340,7 +1340,7 @@
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 78
       }
     ]
   },
@@ -1349,7 +1349,7 @@
     "nome": "Torta Caramelizada de Abacaxi",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "img/produtos/torta-caramelizada-de-abacaxi.webp",
     "disponivel": true,
@@ -1357,11 +1357,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 84
       }
     ]
   },
@@ -1370,7 +1370,7 @@
     "nome": "Torta Caramelizada de Banana",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "",
     "disponivel": true,
@@ -1378,11 +1378,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 84
       }
     ]
   },
@@ -1391,7 +1391,7 @@
     "nome": "Torta Caramelizada de Maçã",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "",
     "disponivel": true,
@@ -1399,11 +1399,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 84
       }
     ]
   },
@@ -1412,7 +1412,7 @@
     "nome": "Torta Caramelizada Mista (2 sabores)",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "",
     "disponivel": true,
@@ -1420,11 +1420,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 59
+        "preco": 84
       }
     ]
   },
@@ -1433,7 +1433,7 @@
     "nome": "Pudim de Leite",
     "descricao": "",
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
-    "preco": 45,
+    "preco": 48,
     "categoria": "sobremesas",
     "foto": "img/produtos/pudim-de-leite.webp",
     "disponivel": true,
@@ -1444,7 +1444,7 @@
     "nome": "Pudim de Chocolate",
     "descricao": "",
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
-    "preco": 45,
+    "preco": 48,
     "categoria": "sobremesas",
     "foto": "",
     "disponivel": true,
@@ -1455,7 +1455,7 @@
     "nome": "Gelatina Mosaico",
     "descricao": "",
     "detalhes": "",
-    "preco": 45,
+    "preco": 55,
     "categoria": "sobremesas",
     "foto": "img/produtos/gelatina-mosaico.webp",
     "disponivel": true,
@@ -1488,7 +1488,7 @@
     "nome": "Manjar Grande",
     "descricao": "",
     "detalhes": "",
-    "preco": 47,
+    "preco": 55,
     "categoria": "sobremesas",
     "foto": "",
     "disponivel": true,
@@ -1499,7 +1499,7 @@
     "nome": "Pudim de Tapioca",
     "descricao": "",
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
-    "preco": 47,
+    "preco": 52,
     "categoria": "sobremesas",
     "foto": "",
     "disponivel": true,
@@ -1510,7 +1510,7 @@
     "nome": "Bolo Pudim de Abacaxi",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 47,
     "categoria": "sobremesas",
     "foto": "",
     "disponivel": true,
@@ -1565,7 +1565,7 @@
     "nome": "Torta de Brócolis com Bacon",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "",
     "disponivel": true,
@@ -1573,11 +1573,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
@@ -1586,7 +1586,7 @@
     "nome": "Torta de Calabresa",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-calabresa.webp",
     "disponivel": true,
@@ -1594,11 +1594,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
@@ -1607,7 +1607,7 @@
     "nome": "Torta de Frango",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-frango.webp",
     "disponivel": true,
@@ -1615,11 +1615,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
@@ -1628,7 +1628,7 @@
     "nome": "Torta de Palmito",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-palmito.webp",
     "disponivel": true,
@@ -1636,11 +1636,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
@@ -1649,7 +1649,7 @@
     "nome": "Torta de Escarola",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "",
     "disponivel": true,
@@ -1657,11 +1657,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
@@ -1670,7 +1670,7 @@
     "nome": "Torta de Abobrinha",
     "descricao": "Disponível nos tamanhos pequena e grande.",
     "detalhes": "",
-    "preco": 39,
+    "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "",
     "disponivel": true,
@@ -1678,11 +1678,11 @@
     "tamanhos": [
       {
         "nome": "Pequena",
-        "preco": 39
+        "preco": 42
       },
       {
         "nome": "Grande",
-        "preco": 78
+        "preco": 84
       }
     ]
   },
