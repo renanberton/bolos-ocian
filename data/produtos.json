@@ -116,7 +116,7 @@
     "detalhes": "",
     "preco": 30,
     "categoria": "bolos-caseiros",
-    "foto": "",
+    "foto": "img/produtos/bolo-de-fuba-bom-bocado-mxn0h4bq.webp",
     "disponivel": true,
     "destaque": "Sem lactose"
   },
@@ -248,7 +248,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/bolo-de-cafe-mxn0h8nb.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -281,7 +281,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/frape-de-laranja-mxn0hfnj.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -292,7 +292,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/frape-de-limao-mxn0hiie.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -303,7 +303,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/frape-de-maracuja-mxn0hlpq.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -347,7 +347,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/bolo-de-pacoca-mxn0hdsl.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -466,7 +466,7 @@
     "detalhes": "",
     "preco": 46,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/bolo-de-maca-com-castanha-mxn0hajk.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -477,7 +477,7 @@
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
     "preco": 27,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/queijadinha-sem-parmesao-mxn0hniw.webp",
     "disponivel": true,
     "destaque": "Sem glúten"
   },
@@ -598,7 +598,7 @@
     "detalhes": "",
     "preco": 49,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-de-maracuja-com-cobertura-mxn0hrd6.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -620,7 +620,7 @@
     "detalhes": "",
     "preco": 39,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-danette-mxn0hufo.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -642,7 +642,7 @@
     "detalhes": "",
     "preco": 45,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-ouro-branco-mxn0i2j1.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -653,7 +653,7 @@
     "detalhes": "",
     "preco": 45,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-ninho-cremoso-com-nutella-mxn0i4d1.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -719,7 +719,7 @@
     "detalhes": "",
     "preco": 57,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-napolitano-com-cobertura-mxn0i7xs.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -752,7 +752,7 @@
     "detalhes": "",
     "preco": 58,
     "categoria": "bolos-vulcao",
-    "foto": "",
+    "foto": "img/produtos/vulcao-de-frutas-vermelhas-mxn0ib80.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -763,7 +763,7 @@
     "detalhes": "",
     "preco": 58,
     "categoria": "bolos-vulcao",
-    "foto": "",
+    "foto": "img/produtos/vulcao-de-limao-mxn0icwm.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -851,7 +851,7 @@
     "detalhes": "",
     "preco": 65,
     "categoria": "bolos-vulcao",
-    "foto": "",
+    "foto": "img/produtos/vulcao-especial-de-limao-com-nutella-mxn0ifo2.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -950,7 +950,7 @@
     "detalhes": "",
     "preco": 110,
     "categoria": "bolos-recheados",
-    "foto": "",
+    "foto": "img/produtos/bolo-recheado-de-abacaxi-com-coco-mxn0ik26.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -971,7 +971,7 @@
     "detalhes": "",
     "preco": 110,
     "categoria": "bolos-recheados",
-    "foto": "",
+    "foto": "img/produtos/bolo-recheado-de-brigadeiro-mxn0imyz.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -1035,7 +1035,7 @@
     "detalhes": "",
     "preco": 55,
     "categoria": "bolos-meio-a-meio",
-    "foto": "",
+    "foto": "img/produtos/meio-a-meio-bicho-de-pe-com-brigadeiro-mxn0iqbe.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -1079,7 +1079,7 @@
     "detalhes": "",
     "preco": 39,
     "categoria": "bolos-piscininha",
-    "foto": "",
+    "foto": "img/produtos/pe-de-moca-mxn0ix95.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -1178,7 +1178,7 @@
     "detalhes": "",
     "preco": 37,
     "categoria": "bolos-diet",
-    "foto": "",
+    "foto": "img/produtos/bolo-diet-de-maca-mxn0iz2l.webp",
     "disponivel": true,
     "destaque": "Sem lactose"
   },
@@ -1309,7 +1309,7 @@
     "detalhes": "",
     "preco": 39,
     "categoria": "tortas-e-cucas",
-    "foto": "",
+    "foto": "img/produtos/cuca-de-goiabada-mxn0j0ua.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -1414,7 +1414,7 @@
     "detalhes": "",
     "preco": 42,
     "categoria": "tortas-e-cucas",
-    "foto": "",
+    "foto": "img/produtos/torta-caramelizada-mista-2-sabores-mxn0jepr.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -1446,7 +1446,7 @@
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
     "preco": 48,
     "categoria": "sobremesas",
-    "foto": "",
+    "foto": "img/produtos/pudim-de-chocolate-mxn0jgcx.webp",
     "disponivel": true,
     "destaque": "Sem glúten"
   },
@@ -1490,7 +1490,7 @@
     "detalhes": "",
     "preco": 55,
     "categoria": "sobremesas",
-    "foto": "",
+    "foto": "img/produtos/manjar-grande-mxn0jlmg.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -1501,7 +1501,7 @@
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
     "preco": 52,
     "categoria": "sobremesas",
-    "foto": "",
+    "foto": "img/produtos/pudim-de-tapioca-mxn0jiay.webp",
     "disponivel": true,
     "destaque": "Sem glúten"
   },
@@ -1512,7 +1512,7 @@
     "detalhes": "",
     "preco": 47,
     "categoria": "sobremesas",
-    "foto": "",
+    "foto": "img/produtos/bolo-pudim-de-abacaxi-mxn0l5bw.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -1545,7 +1545,7 @@
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
     "preco": 35,
     "categoria": "bolos-salgados",
-    "foto": "",
+    "foto": "img/produtos/bolo-salgado-de-queijo-com-calabresa-mxn0k730.webp",
     "disponivel": true,
     "destaque": "Sem glúten"
   },
@@ -1567,7 +1567,7 @@
     "detalhes": "",
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
-    "foto": "",
+    "foto": "img/produtos/torta-de-brocolis-com-bacon-mxn0k9ad.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -1651,7 +1651,7 @@
     "detalhes": "",
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
-    "foto": "",
+    "foto": "img/produtos/torta-de-escarola-mxn0kb71.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
