@@ -29,7 +29,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-chocolate.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -40,7 +40,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-coco.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -62,7 +62,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-formigueiro.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -73,7 +73,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-frape.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -84,7 +84,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-com-coco.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -106,7 +106,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-com-laranja.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -117,7 +117,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-bom-bocado-mxn0h4bq.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": "Sem lactose"
   },
   {
@@ -128,7 +128,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-tradicional-mxn482s4.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -139,7 +139,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-iogurte.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -150,7 +150,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-laranja.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -172,7 +172,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-milho-cremoso.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": "Sem lactose"
   },
   {
@@ -183,7 +183,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-milho-da-fazenda.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": "Sem lactose"
   },
   {
@@ -194,7 +194,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-aipim.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": "Sem lactose"
   },
   {
@@ -238,7 +238,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/cacarola-italiana.webp",
-    "disponivel": false,
+    "disponivel": true,
     "destaque": ""
   },
   {
@@ -337,7 +337,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-napolitano-mxn3dhsj.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -348,7 +348,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-pacoca-mxn0hdsl.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -370,7 +370,7 @@
     "preco": 40,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bem-casado-mxn3dim1.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -391,7 +391,7 @@
     "preco": 40,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-churros.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -412,7 +412,7 @@
     "preco": 42,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-nozes-com-damasco.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -423,7 +423,7 @@
     "preco": 42,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-abacaxi-com-coco-caramelizado.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -434,7 +434,7 @@
     "preco": 45,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bem-casado-com-nutella.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -445,7 +445,7 @@
     "preco": 45,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -456,7 +456,7 @@
     "preco": 45,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -467,7 +467,7 @@
     "preco": 46,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-maca-com-castanha-mxn0hajk.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -478,7 +478,7 @@
     "preco": 27,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/queijadinha-sem-parmesao-mxn0hniw.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -500,7 +500,7 @@
     "preco": 37,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-rabanada.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -511,7 +511,7 @@
     "preco": 75,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/vulcao-de-napolitano-com-nutella-mxn3di81.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -522,7 +522,7 @@
     "preco": 75,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -533,7 +533,7 @@
     "preco": 43,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-de-cenoura-com-cobertura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -555,7 +555,7 @@
     "preco": 43,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-de-coco-molhado.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -599,7 +599,7 @@
     "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-de-maracuja-com-cobertura-mxn0hrd6.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -610,7 +610,7 @@
     "preco": 43,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-de-pacoca-com-cobertura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -621,7 +621,7 @@
     "preco": 39,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-danette-mxn0hufo.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -632,7 +632,7 @@
     "preco": 39,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-ninho-cremoso.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -643,7 +643,7 @@
     "preco": 45,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-ouro-branco-mxn0i2j1.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -654,7 +654,7 @@
     "preco": 45,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-ninho-cremoso-com-nutella-mxn0i4d1.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -665,7 +665,7 @@
     "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -687,7 +687,7 @@
     "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-com-cobertura-de-brigadeiro-mxn3ubgc.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -698,7 +698,7 @@
     "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-com-cobertura-de-cafe.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -709,7 +709,7 @@
     "preco": 49,
     "categoria": "bolos-com-cobertura",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -720,7 +720,7 @@
     "preco": 57,
     "categoria": "bolos-com-cobertura",
     "foto": "img/produtos/bolo-napolitano-com-cobertura-mxn0i7xs.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -731,7 +731,7 @@
     "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-de-cenoura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -753,7 +753,7 @@
     "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-de-frutas-vermelhas-mxn0ib80.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -775,7 +775,7 @@
     "preco": 64,
     "categoria": "bolos-vulcao",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -797,7 +797,7 @@
     "preco": 58,
     "categoria": "bolos-vulcao",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -808,7 +808,7 @@
     "preco": 65,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-especial-de-brigadeiro-mxn3ucbt.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -819,7 +819,7 @@
     "preco": 65,
     "categoria": "bolos-vulcao",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -830,7 +830,7 @@
     "preco": 65,
     "categoria": "bolos-vulcao",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -863,7 +863,7 @@
     "preco": 71,
     "categoria": "bolos-vulcao",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -896,7 +896,7 @@
     "preco": 65,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-especial-de-pacoca-com-nutella.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -907,7 +907,7 @@
     "preco": 71,
     "categoria": "bolos-vulcao",
     "foto": "img/produtos/vulcao-especial-de-prestigio.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -918,7 +918,7 @@
     "preco": 65,
     "categoria": "linha-encanto",
     "foto": "img/produtos/red-velvet-com-morango.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -929,7 +929,7 @@
     "preco": 65,
     "categoria": "linha-encanto",
     "foto": "img/produtos/brigadeiro-com-morango.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -940,7 +940,7 @@
     "preco": 65,
     "categoria": "linha-encanto",
     "foto": "img/produtos/ninho-com-morango.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -951,7 +951,7 @@
     "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "img/produtos/bolo-recheado-de-abacaxi-com-coco-mxn0ik26.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -972,7 +972,7 @@
     "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "img/produtos/bolo-recheado-de-brigadeiro-mxn0imyz.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -993,7 +993,7 @@
     "preco": 110,
     "categoria": "bolos-recheados",
     "foto": "img/produtos/bolo-recheado-de-prestigio.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1014,7 +1014,7 @@
     "preco": 55,
     "categoria": "bolos-meio-a-meio",
     "foto": "img/produtos/meio-a-meio-ninho-com-brigadeiro.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1025,7 +1025,7 @@
     "preco": 55,
     "categoria": "bolos-meio-a-meio",
     "foto": "img/produtos/meio-a-meio-limao-com-brigadeiro.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1036,7 +1036,7 @@
     "preco": 55,
     "categoria": "bolos-meio-a-meio",
     "foto": "img/produtos/meio-a-meio-bicho-de-pe-com-brigadeiro-mxn0iqbe.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1047,7 +1047,7 @@
     "preco": 64,
     "categoria": "bolos-meio-a-meio",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1058,7 +1058,7 @@
     "preco": 39,
     "categoria": "bolos-piscininha",
     "foto": "img/produtos/piscininha-simples.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1069,7 +1069,7 @@
     "preco": 42,
     "categoria": "bolos-piscininha",
     "foto": "img/produtos/piscininha-especial.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1080,7 +1080,7 @@
     "preco": 39,
     "categoria": "bolos-piscininha",
     "foto": "img/produtos/pe-de-moca-mxn0ix95.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1091,7 +1091,7 @@
     "preco": 37,
     "categoria": "bolos-integrais",
     "foto": "img/produtos/integral-de-banana-com-passas.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1102,7 +1102,7 @@
     "preco": 37,
     "categoria": "bolos-integrais",
     "foto": "img/produtos/integral-de-maca-com-passas.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1113,7 +1113,7 @@
     "preco": 42,
     "categoria": "bolos-integrais",
     "foto": "img/produtos/integral-de-banana-com-nozes.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1124,7 +1124,7 @@
     "preco": 42,
     "categoria": "bolos-integrais",
     "foto": "img/produtos/integral-de-maca-com-nozes.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1135,7 +1135,7 @@
     "preco": 37,
     "categoria": "bolos-diet",
     "foto": "img/produtos/bolo-diet-de-chocolate-mxn3ud6x.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1146,7 +1146,7 @@
     "preco": 37,
     "categoria": "bolos-diet",
     "foto": "img/produtos/bolo-diet-de-banana.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1157,7 +1157,7 @@
     "preco": 37,
     "categoria": "bolos-diet",
     "foto": "img/produtos/bolo-diet-de-laranja.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1168,7 +1168,7 @@
     "preco": 37,
     "categoria": "bolos-diet",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1179,7 +1179,7 @@
     "preco": 37,
     "categoria": "bolos-diet",
     "foto": "img/produtos/bolo-diet-de-maca-mxn0iz2l.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1190,7 +1190,7 @@
     "preco": 35,
     "categoria": "bolos-diet",
     "foto": "img/produtos/bolo-diet-de-cenoura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -1231,7 +1231,7 @@
     "nome": "Baby Cobertura",
     "descricao": "",
     "detalhes": "",
-    "preco": 31,
+    "preco": 36,
     "categoria": "bolos-baby",
     "foto": "",
     "disponivel": true,
@@ -1242,7 +1242,7 @@
     "nome": "Baby Vulcão Tradicional",
     "descricao": "",
     "detalhes": "",
-    "preco": 34,
+    "preco": 40,
     "categoria": "bolos-baby",
     "foto": "",
     "disponivel": true,
@@ -1253,7 +1253,7 @@
     "nome": "Baby Vulcão Nutella",
     "descricao": "",
     "detalhes": "",
-    "preco": 36,
+    "preco": 40,
     "categoria": "bolos-baby",
     "foto": "",
     "disponivel": true,
@@ -1267,7 +1267,7 @@
     "preco": 14,
     "categoria": "bolos-de-pote",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1278,7 +1278,7 @@
     "preco": 16,
     "categoria": "bolos-de-pote",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1289,7 +1289,7 @@
     "preco": 39,
     "categoria": "tortas-e-cucas",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1310,7 +1310,7 @@
     "preco": 39,
     "categoria": "tortas-e-cucas",
     "foto": "img/produtos/cuca-de-goiabada-mxn0j0ua.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1331,7 +1331,7 @@
     "preco": 39,
     "categoria": "tortas-e-cucas",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1352,7 +1352,7 @@
     "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "img/produtos/torta-caramelizada-de-abacaxi.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1373,7 +1373,7 @@
     "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1394,7 +1394,7 @@
     "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1415,7 +1415,7 @@
     "preco": 42,
     "categoria": "tortas-e-cucas",
     "foto": "img/produtos/torta-caramelizada-mista-2-sabores-mxn0jepr.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1447,7 +1447,7 @@
     "preco": 48,
     "categoria": "sobremesas",
     "foto": "img/produtos/pudim-de-chocolate-mxn0jgcx.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -1458,7 +1458,7 @@
     "preco": 55,
     "categoria": "sobremesas",
     "foto": "img/produtos/gelatina-mosaico.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1466,7 +1466,7 @@
     "nome": "Pudim Ninho com Frutas Vermelhas",
     "descricao": "",
     "detalhes": "",
-    "preco": 55,
+    "preco": 65,
     "categoria": "sobremesas",
     "foto": "img/produtos/pudim-ninho-com-frutas-vermelhas.webp",
     "disponivel": true,
@@ -1491,7 +1491,7 @@
     "preco": 55,
     "categoria": "sobremesas",
     "foto": "img/produtos/manjar-grande-mxn0jlmg.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1502,7 +1502,7 @@
     "preco": 52,
     "categoria": "sobremesas",
     "foto": "img/produtos/pudim-de-tapioca-mxn0jiay.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -1513,7 +1513,7 @@
     "preco": 47,
     "categoria": "sobremesas",
     "foto": "img/produtos/bolo-pudim-de-abacaxi-mxn0l5bw.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -1535,7 +1535,7 @@
     "preco": 35,
     "categoria": "bolos-salgados",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -1546,7 +1546,7 @@
     "preco": 35,
     "categoria": "bolos-salgados",
     "foto": "img/produtos/bolo-salgado-de-queijo-com-calabresa-mxn0k730.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -1557,7 +1557,7 @@
     "preco": 35,
     "categoria": "bolos-salgados",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
@@ -1568,7 +1568,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-brocolis-com-bacon-mxn0k9ad.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1589,7 +1589,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-calabresa.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1610,7 +1610,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-frango.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1631,7 +1631,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-palmito.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1652,7 +1652,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-escarola-mxn0kb71.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1673,7 +1673,7 @@
     "preco": 42,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1694,7 +1694,7 @@
     "preco": 45,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-de-carne-seca.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1715,7 +1715,7 @@
     "preco": 45,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
@@ -1736,7 +1736,7 @@
     "preco": 45,
     "categoria": "tortas-salgadas-com-catupiry",
     "foto": "img/produtos/torta-portuguesa.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "",
     "tamanhos": [
       {
