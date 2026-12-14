@@ -489,7 +489,7 @@
     "preco": 29,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem glúten"
   },
   {
