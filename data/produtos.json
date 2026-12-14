@@ -7,7 +7,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-banana-com-canela.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -18,7 +18,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-cenoura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -29,7 +29,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-chocolate.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -40,7 +40,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-coco.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -51,7 +51,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-chococo.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -62,7 +62,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-formigueiro.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -73,7 +73,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-frape.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -84,7 +84,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-com-coco.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -95,7 +95,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-com-erva-doce.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -106,7 +106,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-com-laranja.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -117,7 +117,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-bom-bocado-mxn0h4bq.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -128,7 +128,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-fuba-tradicional-mxn482s4.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -139,7 +139,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-iogurte.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -150,7 +150,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-laranja.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -161,7 +161,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-maca-com-canela.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -172,7 +172,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-milho-cremoso.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -183,7 +183,7 @@
     "preco": 30,
     "categoria": "bolos-caseiros",
     "foto": "img/produtos/bolo-de-milho-da-fazenda.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -194,7 +194,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-aipim.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -205,7 +205,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -216,7 +216,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -227,7 +227,7 @@
     "preco": 34,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolotone.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -238,7 +238,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/cacarola-italiana.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -249,7 +249,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-cafe-mxn0h8nb.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -260,7 +260,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/bolo-de-cenoura-com-gotas-de-chocolate.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -271,7 +271,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/frape-de-cenoura.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": "Sem lactose"
   },
   {
@@ -282,7 +282,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/frape-de-laranja-mxn0hfnj.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -293,7 +293,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/frape-de-limao-mxn0hiie.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
@@ -304,7 +304,7 @@
     "preco": 32,
     "categoria": "bolos-especiais",
     "foto": "img/produtos/frape-de-maracuja-mxn0hlpq.webp",
-    "disponivel": true,
+    "disponivel": false,
     "destaque": ""
   },
   {
