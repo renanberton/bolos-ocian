@@ -488,7 +488,7 @@
     "detalhes": "Preparado sem a adição de ingredientes que contenham glúten, porém produzido em ambiente compartilhado, podendo haver contaminação cruzada. Não recomendado para pessoas com doença celíaca.",
     "preco": 29,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/queijadinha-com-parmesao-mxn3uup5.webp",
     "disponivel": false,
     "destaque": "Sem glúten"
   },
@@ -686,7 +686,7 @@
     "detalhes": "",
     "preco": 49,
     "categoria": "bolos-com-cobertura",
-    "foto": "",
+    "foto": "img/produtos/bolo-com-cobertura-de-brigadeiro-mxn3ubgc.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -807,7 +807,7 @@
     "detalhes": "",
     "preco": 65,
     "categoria": "bolos-vulcao",
-    "foto": "",
+    "foto": "img/produtos/vulcao-especial-de-brigadeiro-mxn3ucbt.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -1134,7 +1134,7 @@
     "detalhes": "",
     "preco": 37,
     "categoria": "bolos-diet",
-    "foto": "",
+    "foto": "img/produtos/bolo-diet-de-chocolate-mxn3ud6x.webp",
     "disponivel": true,
     "destaque": ""
   },
