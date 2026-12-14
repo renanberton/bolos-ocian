@@ -336,7 +336,7 @@
     "detalhes": "",
     "preco": 32,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/bolo-napolitano-mxn3dhsj.webp",
     "disponivel": true,
     "destaque": ""
   },
@@ -369,7 +369,7 @@
     "detalhes": "",
     "preco": 40,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/bem-casado-mxn3dim1.webp",
     "disponivel": true,
     "destaque": "",
     "tamanhos": [
@@ -510,7 +510,7 @@
     "detalhes": "",
     "preco": 75,
     "categoria": "bolos-especiais",
-    "foto": "",
+    "foto": "img/produtos/vulcao-de-napolitano-com-nutella-mxn3di81.webp",
     "disponivel": true,
     "destaque": ""
   },
